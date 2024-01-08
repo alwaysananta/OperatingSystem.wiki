@@ -15,8 +15,10 @@ Security: The operating system ensures user data and system resources are secure
 
 ## System's Perspective:
 The system's perspective delves into the behind-the-scenes management of hardware and resources to ensure the overall functionality and efficiency of the computer system.
-Resource Management: The OS manages hardware resources such as CPU, memory, disk space, and peripherals. It allocates resources efficiently to different applications and processes.
-Process Management: The OS oversees the execution of processes, ensuring they run efficiently without interfering with each other. This involves task scheduling, synchronization, and communication between processes.
+### Resource Management: 
+The OS manages hardware resources such as CPU, memory, disk space, and peripherals. It allocates resources efficiently to different applications and processes.
+### Process Management: 
+The OS oversees the execution of processes, ensuring they run efficiently without interfering with each other. This involves task scheduling, synchronization, and communication between processes.
 Memory Management: The OS allocates and deallocates memory for processes, ensuring efficient use of available RAM and swapping data between RAM and storage when needed.
 File System Management: The OS maintains the file system, handling tasks like file creation, deletion, and organization. It ensures data integrity and provides mechanisms for data backup and recovery.
 Device Management: The OS communicates with and manages input/output devices such as keyboards, mice, printers, and storage devices.
