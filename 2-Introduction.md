@@ -8,23 +8,23 @@ There are two primary views of an operating system: the user's perspective and t
 
 ### User's Perspective:
 The user's perspective focuses on the interface and interaction with applications.
-**User Interface:** 
+* **User Interface:** 
 This is what users interact with. It can be a command-line interface (CLI) or a graphical user interface (GUI). CLI requires users to type commands, while GUI provides a visual environment with icons and windows.
-**Applications:** 
+* **Applications:** 
 Users interact with various applications and software, and the operating system facilitates their execution. The OS manages resources to ensure smooth application functioning.
-**File System:** 
+* **File System:** 
 The OS provides a file system that organizes and manages data on storage devices. Users work with files and directories to store and retrieve information.
-**Security:** 
+* **Security:** 
 The operating system ensures user data and system resources are secure. This includes user authentication, access controls, and protection against malware.
 
 ### System's Perspective:
 The system's perspective delves into the behind-the-scenes management of hardware and resources to ensure the overall functionality and efficiency of the computer system.
-**Resource Management:**
+* **Resource Management:**
 The OS manages hardware resources such as CPU, memory, disk space, and peripherals. It allocates resources efficiently to different applications and processes.
-**Process Management:**
+* **Process Management:**
 The OS oversees the execution of processes, ensuring they run efficiently without interfering with each other. This involves task scheduling, synchronization, and communication between processes.
 Memory Management: The OS allocates and deallocates memory for processes, ensuring efficient use of available RAM and swapping data between RAM and storage when needed.
-**File System Management:** 
+* **File System Management:** 
 The OS maintains the file system, handling tasks like file creation, deletion, and organization. It ensures data integrity and provides mechanisms for data backup and recovery.
-**Device Management:** 
+* **Device Management:** 
 The OS communicates with and manages input/output devices such as keyboards, mice, printers, and storage devices.
